@@ -1,0 +1,24 @@
+1. teszt:
+
+    bemenet: 1000 Ft
+    kimenet: Ad 1000 Ft-ot
+
+2. teszt
+
+    bemenet: 100000 Ft
+    kimenet: Ad 100000 Ft-ot
+
+3. teszt
+
+    bemenet: 1 Ft
+    kimenet: Túl kevés
+
+4. teszt 
+
+    bemenet: -5000 Ft
+    kimenet: Nem lehet negatív szám
+
+5. teszt
+
+    bemenet: asdfgh
+    kimenet: Nem szám
